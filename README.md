@@ -6,3 +6,6 @@ All my apps are free, open-source, and completely offline with zero ads or track
 - **UPI ID:** `priyam.rai@ptaxis` *(Tap/copy to pay via any UPI app)*
 
 <img src="upi-qr.png" alt="UPI QR Code" width="180" />
+
+### International (Ko-fi)
+[![Ko-fi](https://img.shields.io/badge/Support%20on%20Ko--fi-000000?style=for-the-badge&logo=ko-fi&logoColor=FFFFFF)](https://ko-fi.com/priyamrai)
